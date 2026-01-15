@@ -1,15 +1,19 @@
-### Hi there, I'm Lucky! 👋
+### /sys/admin/architect
 
-I am a Supply Chain professional and AI Developer passionate about building autonomous agents and workflow automation.
+**Building autonomous reasoning engines at the intersection of Supply Chain Logic and Agentic AI.**
 
-**🔭 I’m currently working on:**
-* **Nexus Investing:** An autonomous multi-agent trading platform using a Hybrid Multi-LLM Architecture (Gemini, GPT-4o, Claude) orchestrated via **LangGraph**.
-* **Nexus Living:** A "Dual-Brain" AI home concierge service built with **n8n** and **Gemini Pro**.
+I design self-correcting multi-agent systems that solve high-dimensional optimization problems. My work focuses on replacing linear workflows with "Dual-Brain" cognitive architectures.
 
-**🛠 Tech Stack:**
-* **Languages:** Python, JavaScript
-* **AI & Automation:** LangGraph, Azure AI Foundry, n8n, Streamlit
-* **Business Tech:** SAP IBP, Power BI, Power Apps
+---
 
-**📫 Reach out:**
-* Ask me about **Supply Chain Logic** or **Agentic AI Workflows**.
+### 📡 Current Deployments
+
+| System | Architecture | Status |
+| :--- | :--- | :--- |
+| **NEXUS INVESTING** | **Hybrid Multi-LLM Swarm** (Gemini + GPT-4o) on LangGraph. Autonomous financial signal processing and execution. | `DEPLOYED` |
+| **NEXUS LIVING** | **Ambient Intelligence Layer** via n8n & Gemini Pro. Predictive home concierge and resource management. | `ACTIVE` |
+
+### 🛠 Core Stack
+`Python` `LangGraph` `Vector Logic` `Azure AI Foundry` `Autonomous Agents`
+
+> "True automation isn't about faster scripts. It's about teaching silicon to think."
