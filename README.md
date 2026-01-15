@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Lucky! 👋
 
-<!--
-**lpgill03/lpgill03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Supply Chain professional and AI Developer passionate about building autonomous agents and workflow automation.
 
-Here are some ideas to get you started:
+**🔭 I’m currently working on:**
+* **Nexus Investing:** An autonomous multi-agent trading platform using a Hybrid Multi-LLM Architecture (Gemini, GPT-4o, Claude) orchestrated via **LangGraph**.
+* **Nexus Living:** A "Dual-Brain" AI home concierge service built with **n8n** and **Gemini Pro**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🛠 Tech Stack:**
+* **Languages:** Python, JavaScript
+* **AI & Automation:** LangGraph, Azure AI Foundry, n8n, Streamlit
+* **Business Tech:** SAP IBP, Power BI, Power Apps
+
+**📫 Reach out:**
+* Ask me about **Supply Chain Logic** or **Agentic AI Workflows**.
